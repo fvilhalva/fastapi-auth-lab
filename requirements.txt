@@ -1,0 +1,5 @@
+fastapi>=0.95
+uvicorn[standard]>=0.22
+SQLAlchemy>=1.4
+passlib[bcrypt]
+PyJWT

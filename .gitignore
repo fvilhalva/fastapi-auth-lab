@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+env/
+venv/
+.env
+*.db
+fastapi_auth_lab.db
